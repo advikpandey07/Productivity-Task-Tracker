@@ -7,7 +7,6 @@ A menu-driven Python console app that stores tasks in JSON, validates every inpu
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-charts-11557c)
 ![Tests](https://img.shields.io/badge/unit%20tests-23%20passing-2ea44f)
 
-> BCA (AI/DS) Section-E capstone project by **Advik Pandey** - phases: Design, Implementation, Analysis, Testing, Report.
 
 ## Features
 
