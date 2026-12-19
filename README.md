@@ -24,25 +24,6 @@ A menu-driven Python console app that stores tasks in JSON, validates every inpu
 <img width="1425" height="1155" alt="project_structure" src="https://github.com/user-attachments/assets/93726c6f-b680-437a-88d0-63bfa688cb52" />
 
 ```
-productivity-task-tracker/
-├── main.py                 # entry point (menu app, or `test`)
-├── requirements.txt
-├── README.md
-├── .gitignore
-├── tracker/
-│   ├── config.py           # constants
-│   ├── errors.py           # TaskError
-│   ├── validation.py       # input validators
-│   ├── storage.py          # JSON load/save
-│   ├── tasks.py            # add / update / delete / search / display
-│   ├── sample_data.py      # 40 reproducible demo tasks
-│   ├── analysis.py         # Pandas metrics + console report
-│   ├── charts.py           # Matplotlib charts
-│   └── cli.py              # menu loop
-├── tests/test_tracker.py   # 23 unit tests
-├── scripts/generate_assets.py
-└── docs/images/            # screenshots, charts, diagrams
-```
 
 ## Workflow
 
