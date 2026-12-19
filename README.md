@@ -20,14 +20,14 @@ A menu-driven Python console app that stores tasks in JSON, validates every inpu
 
 ## Project structure
 
-<img width="1425" height="1155" alt="project_structure" src="https://github.com/user-attachments/assets/93726c6f-b680-437a-88d0-63bfa688cb52" />
+<img width="1425" height="1155" alt="project_structure" src="https://github.com/user-attachments/assets/93726c6f-b680-437a-88d0-63bfa688cb52"/>
 
 
 ## Workflow
 
 Every action follows the same path: **input, validation, operation, save**. Invalid input never reaches storage.
 
-<<img width="1308" height="630" alt="workflow" src="https://github.com/user-attachments/assets/0cb09a43-87c5-41c1-aad5-9c77d7e6c7b2" />
+<img width="1308" height="630" alt="workflow" src="https://github.com/user-attachments/assets/0cb09a43-87c5-41c1-aad5-9c77d7e6c7b2" />
 
 ## Getting started
 
