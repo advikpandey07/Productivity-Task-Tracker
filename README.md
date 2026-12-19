@@ -21,7 +21,7 @@ A menu-driven Python console app that stores tasks in JSON, validates every inpu
 
 ## Project structure
 
-Project structure(<img width="1425" height="1155" alt="project_structure" src="https://github.com/user-attachments/assets/93726c6f-b680-437a-88d0-63bfa688cb52" />)
+<img width="1425" height="1155" alt="project_structure" src="https://github.com/user-attachments/assets/93726c6f-b680-437a-88d0-63bfa688cb52" />
 
 ```
 productivity-task-tracker/
@@ -48,7 +48,7 @@ productivity-task-tracker/
 
 Every action follows the same path: **input, validation, operation, save**. Invalid input never reaches storage.
 
-Workflow(<img width="1308" height="630" alt="workflow" src="https://github.com/user-attachments/assets/6ef14ea8-1495-4760-b966-b8bf038ee6de" />)
+<img width="1308" height="630" alt="workflow" src="https://github.com/user-attachments/assets/6ef14ea8-1495-4760-b966-b8bf038ee6de" />
 
 ## Getting started
 
@@ -81,8 +81,8 @@ python main.py test     # run the 23 unit tests
 
 | | |
 |---|---|
-Add task(<img width="1380" height="1422" alt="screenshot_01_add_task" src="https://github.com/user-attachments/assets/bdb035c8-a63a-4fa1-9b0a-164f14a761ad" />) 
-Sample data and search(<img width="1380" height="1356" alt="screenshot_02_sample_and_search" src="https://github.com/user-attachments/assets/b5beae39-1f7b-48db-8d03-d47f72f26ebc" />) 
+## Add task<img width="1380" height="1422" alt="screenshot_01_add_task" src="https://github.com/user-attachments/assets/bdb035c8-a63a-4fa1-9b0a-164f14a761ad" />
+## Sample data and search<img width="1380" height="1356" alt="screenshot_02_sample_and_search" src="https://github.com/user-attachments/assets/b5beae39-1f7b-48db-8d03-d47f72f26ebc" /> 
 
 | *Add a task, with validation retries* | *Load sample data and search* |
 
