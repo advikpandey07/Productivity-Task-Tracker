@@ -1,0 +1,26 @@
+# Runtime data created by the app (user's own tasks)
+tasks.json
+tasks.json.corrupt
+*.tmp
+
+# Generated charts from running option 7 (docs/images keeps the showcase copies)
+charts/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
