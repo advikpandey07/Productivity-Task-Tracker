@@ -126,4 +126,4 @@ Screenshots are produced by running the real menu code with scripted answers, so
 
 ## Author
 
-**Advik Pandey** - BCA (AI/DS), Section-E.
+**Advik Pandey**
