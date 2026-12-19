@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36580780/README.md)
 # Productivity & Task Tracker
 
 A menu-driven Python console app that stores tasks in JSON, validates every input, and uses **Pandas** and **Matplotlib** to turn your task history into productivity metrics, charts and plain-language insights.
@@ -22,7 +21,8 @@ A menu-driven Python console app that stores tasks in JSON, validates every inpu
 
 ## Project structure
 
-![Project structure](docs/images/project_structure.png)
+![Project structure](<img width="1425" height="1155" alt="project_structure" src="https://github.com/user-attachments/assets/93726c6f-b680-437a-88d0-63bfa688cb52" />
+)
 
 ```
 productivity-task-tracker/
@@ -49,7 +49,8 @@ productivity-task-tracker/
 
 Every action follows the same path: **input, validation, operation, save**. Invalid input never reaches storage.
 
-![Workflow](docs/images/workflow.png)
+![Workflow](<img width="1308" height="630" alt="workflow" src="https://github.com/user-attachments/assets/6ef14ea8-1495-4760-b966-b8bf038ee6de" />
+)
 
 ## Getting started
 
@@ -82,18 +83,26 @@ python main.py test     # run the 23 unit tests
 
 | | |
 |---|---|
-| ![Add task](docs/images/screenshot_01_add_task.png) | ![Sample data and search](docs/images/screenshot_02_sample_and_search.png) |
+| ![Add task](<img width="1380" height="1422" alt="screenshot_01_add_task" src="https://github.com/user-attachments/assets/bdb035c8-a63a-4fa1-9b0a-164f14a761ad" />
+) | ![Sample data and search](<img width="1380" height="1356" alt="screenshot_02_sample_and_search" src="https://github.com/user-attachments/assets/b5beae39-1f7b-48db-8d03-d47f72f26ebc" />
+) |
 | *Add a task, with validation retries* | *Load sample data and search* |
-| ![Complete and delete](docs/images/screenshot_03_complete_and_delete.png) | ![Analysis report](docs/images/screenshot_04_analysis_report.png) |
+| ![Complete and delete](<img width="1380" height="1818" alt="screenshot_03_complete_and_delete" src="https://github.com/user-attachments/assets/481e05f6-b9f8-480b-9e0b-bf099ccccff7" />
+) | ![Analysis report](<img width="1380" height="1224" alt="screenshot_04_analysis_report" src="https://github.com/user-attachments/assets/5e2298b2-9bfb-4b17-9423-4a7632b9cac3" />
+) |
 | *Complete, delete and error handling* | *Productivity report* |
 
-![Unit tests](docs/images/screenshot_05_unit_tests.png)
+![Unit tests](<img width="1380" height="1092" alt="screenshot_05_unit_tests" src="https://github.com/user-attachments/assets/41023a26-aed7-4f67-beba-b046f35b3c23" />
+)
 
 ## Charts
 
-![Completion trend](docs/images/completion_trend.png)
-![Tasks by category](docs/images/tasks_by_category.png)
-![Completion rate by priority](docs/images/priority_completion_rate.png)
+![Completion trend](<img width="1350" height="675" alt="completion_trend" src="https://github.com/user-attachments/assets/cc0ceffc-0603-45eb-9802-f6dfe18e7d0d" />
+)
+![Tasks by category](<img width="1350" height="675" alt="tasks_by_category" src="https://github.com/user-attachments/assets/2e9cc000-e287-4d58-bdac-6abda10c5758" />
+)
+![Completion rate by priority](<img width="1350" height="675" alt="priority_completion_rate" src="https://github.com/user-attachments/assets/ae1a8570-4128-4217-8e54-ce10495f0458" />
+)
 
 > The sample data is randomly generated (fixed seed, dates relative to the day you run it), so figures illustrate the pipeline. With your own tasks the same code reports your real habits.
 
